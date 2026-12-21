@@ -96,7 +96,7 @@ if ($name === '' || $email === '') {
 } elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     $errors[] = "Per favore, inserisci un indirizzo email valido";
 } else {
-    $to = 'franco.maggi@gmail.com';
+    $to = 'daniela.lani@gmail.com';
     $subject = "Messaggio di contatto da danielalani.com";
 
     $safeName = htmlspecialchars($name, ENT_QUOTES, 'UTF-8');
