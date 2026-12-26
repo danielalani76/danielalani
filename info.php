@@ -1,10 +1,6 @@
 <?php
 
-// Show all information, defaults to INFO_ALL
-phpinfo();
-
-// Show just the module information.
-// phpinfo(8) yields identical results.
-phpinfo(INFO_MODULES);
-
-?>
+// La diagnostica del server non deve essere accessibile dal sito.
+http_response_code(404);
+header('Cache-Control: no-store');
+exit;
